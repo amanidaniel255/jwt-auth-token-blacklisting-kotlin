@@ -26,13 +26,20 @@ dependencies {
     implementation(ktorLibs.server.netty)
     implementation(ktorLibs.server.statusPages)
     implementation(libs.exposed.core)
-    implementation(libs.exposed.r2dbc)
     implementation(libs.flaxoos.ktor.server.rateLimiting)
-    implementation(libs.h2database.h2)
-    implementation(libs.h2database.r2dbc)
     implementation(libs.logback.classic)
     implementation(libs.postgresql)
 
     testImplementation(kotlin("test"))
     testImplementation(ktorLibs.server.testHost)
+
+    implementation(libs.exposed.jdbc)
+    implementation(libs.exposed.dao)
+    implementation(libs.exposed.datetime)
+    implementation(libs.hikari.cp)
+    implementation(libs.flyway.core)
+    implementation(libs.flyway.postgres)
+    implementation(libs.jdbcrypt)
+    implementation(libs.jakarta.mail)
+
 }
