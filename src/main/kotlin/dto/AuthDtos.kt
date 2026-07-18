@@ -19,7 +19,7 @@ data class LoginRequest(
 )
 
 @Serializable
-data class VerifyEmail(
+data class VerifyEmailRequest(
     val token: String
 )
 
